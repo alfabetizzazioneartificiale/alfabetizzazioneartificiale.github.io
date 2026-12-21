@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alfabetizzazione artificiale · il sito del libro</title>
-<meta name="description" content="I materiali di «Alfabetizzazione artificiale. Un manuale per comprendere e usare l'intelligenza artificiale», di Paolo Buonanno e Stefano Coniglio: risposte alle domande di ripasso, indice dei casi, approfondimenti e file delle attività.">
+<title>Alfabetizzazione artificiale · Paolo Buonanno e Stefano Coniglio</title>
+<meta name="description" content="Il sito di «Alfabetizzazione artificiale. Un manuale per comprendere e usare l'intelligenza artificiale», di Paolo Buonanno e Stefano Coniglio: il primo capitolo, le risposte alle domande di ripasso, l'indice dei casi, i file dei laboratori e gli approfondimenti.">
 <meta property="og:title" content="Alfabetizzazione artificiale">
-<meta property="og:description" content="Un manuale per comprendere e usare l'intelligenza artificiale: i materiali del libro.">
+<meta property="og:description" content="Un manuale per comprendere e usare l'intelligenza artificiale.">
 <meta property="og:image" content="https://alfabetizzazioneartificiale.github.io/copertina_piccola.jpg">
 <meta name="theme-color" content="#fdf8f2">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -18,8 +18,10 @@
   <a class="marchio" href="./">Manuale</a>
   <span class="filetto" aria-hidden="true"></span>
   <nav aria-label="Sezioni del sito">
-    <a href="./" aria-current="page">Materiali</a>
+    <a href="#materiali">Materiali</a>
+    <a href="#laboratori">Laboratori</a>
     <a href="approfondimenti/">Approfondimenti</a>
+    <a href="#autori">Gli autori</a>
   </nav>
 </header>
 
@@ -33,78 +35,106 @@
       <h1 class="titolo"><span class="riga1">Alfabetizzazione</span><span class="riga2">artificiale</span></h1>
       <hr class="trattino">
       <p class="sottotitolo">Un manuale per comprendere e usare l'intelligenza artificiale</p>
-      <p class="autori">Paolo Buonanno · Stefano Coniglio<span>Università degli Studi di Bergamo</span></p>
+      <p class="autori">Paolo Buonanno · Stefano Coniglio</p>
       <div class="pulsanti">
-        <a class="pulsante pieno" href="risposte.pdf">Risposte alle domande di ripasso <small>PDF</small></a>
-        <a class="pulsante" href="indice_dei_casi.pdf">Indice dei casi <small>PDF</small></a>
+        <a class="pulsante pieno" href="primo_capitolo.pdf">Leggi il primo capitolo <small>PDF</small></a>
+        <a class="pulsante" href="#materiali">Vai ai materiali ↓</a>
       </div>
     </div>
   </section>
-
   <div class="rete" role="presentation"></div>
-
-  <section class="sezione" id="materiali">
-    <h2>I materiali a cui il libro rimanda</h2>
-    <p class="guida">Le risposte e l'indice dei casi completano il volume; gli approfondimenti e i file delle attività accompagnano i capitoli che li citano. I numeri di pagina si riferiscono all'edizione cartacea.</p>
-
-    <div class="schede">
-      <div class="scheda">
-        <p class="capitolo">Tutti i capitoli</p>
-        <h3>Risposte e indice dei casi</h3>
-        <p>Le risposte alle domande di ripasso che chiudono ogni capitolo, e l'elenco dei casi raccontati nel libro, con la pagina in cui compaiono.</p>
-        <div class="azioni">
-          <a href="risposte.pdf">Risposte <span class="formato">PDF</span></a>
-          <a href="indice_dei_casi.pdf">Indice dei casi <span class="formato">PDF</span></a>
-        </div>
-      </div>
-
-      <div class="scheda viola">
-        <p class="capitolo">Capitoli 4, 5 e 6</p>
-        <h3>Approfondimenti</h3>
-        <p>Altre tappe della storia dell'IA, con le parole dei pionieri e alcune immagini; che cosa si calcola con i vettori delle parole; se si possa leggere la catena di pensiero di un modello.</p>
-        <div class="azioni"><a href="approfondimenti/">Leggi gli approfondimenti</a></div>
-      </div>
-
-      <div class="scheda blu" id="dati">
-        <p class="capitolo">Capitolo 13</p>
-        <h3>Analizzare dati e scrivere codice</h3>
-        <p>Il questionario, due raccolte di dati pubblici per i progetti finali e le pagine salvate di un ateneo inventato, da cui raccogliere un elenco con un programma.</p>
-        <div class="azioni"><a href="materiali_dati.zip">Scarica i dati <span class="formato">ZIP, 200 kB</span></a></div>
-      </div>
-
-      <div class="scheda" id="agenti">
-        <p class="capitolo">Capitoli 14 e 15</p>
-        <h3>I file degli agenti</h3>
-        <p>I testi iniziali dei casi, le skill e i riscontri attesi, da usare con un agente. Tutti i dati sono fittizi; il libro contiene comunque ciò che serve agli esercizi.</p>
-        <div class="azioni"><a href="materiali_agenti.zip">Scarica i file <span class="formato">ZIP, 160 kB</span></a></div>
-      </div>
-    </div>
-
-    <details class="contenuto">
-      <summary>Che cosa contengono i due archivi</summary>
-      <div>
-        <p><strong>Dati del capitolo 13</strong> (<code>materiali_dati.zip</code>): il questionario fittizio, con la descrizione delle colonne; due raccolte di dati veri e pubblici per i primi due progetti finali, con le loro licenze; per il quarto, le pagine salvate del sito di un ateneo inventato, in due copie (marzo e settembre). La dashboard del PIL, il terzo progetto, scarica i suoi dati dalla Banca Mondiale.</p>
-        <p><strong>File degli agenti</strong> (<code>materiali_agenti.zip</code>):</p>
-        <ul>
-          <li><strong>Dossier</strong> (<code>dossier/</code>): cinque file sui consumi elettrici di due edifici, due soli dei quali servono al confronto, con la consegna e i risultati attesi.</li>
-          <li><strong>Studio</strong> (<code>studio/</code>): appunti e schede da confrontare con il programma d'esame, le richieste, i riscontri attesi e le skill per controllare i materiali e pianificare lo studio.</li>
-          <li><strong>Incontro</strong> (<code>incontro/</code>): i dati di un incontro da organizzare, il programma e il budget attesi, le skill per aggiornare il programma e controllare il budget.</li>
-          <li><strong>Città</strong> (<code>citta/</code>): due pacchetti di alloggio da confrontare, i riscontri sui costi e la skill per confrontare costi omogenei.</li>
-          <li><strong>Avvisi</strong> (<code>avvisi/</code>): quattro avvisi per gli studenti, l'archivio prima e dopo l'aggiornamento, il monitoraggio di una pagina pubblica e la skill per aggiornare gli avvisi.</li>
-          <li><strong>Quiz</strong> (<code>quiz/</code>): le richieste per preparare con un agente un quiz di ripasso, i riscontri attesi e il foglio per la prova con tre compagni.</li>
-          <li><strong>Istruzione nascosta</strong> (<code>istruzione_nascosta/</code>): una scheda sul ciclo dell'acqua, in PDF, con una riga invisibile che chiede all'assistente di chiudere il riassunto con una frase falsa, e il suo sorgente.</li>
-          <li><strong>Skill</strong> (<code>skill/</code>): le otto skill come cartelle con un file <code>SKILL.md</code>, da caricare in un'applicazione che le supporta.</li>
-          <li><strong>Registro delle prove</strong> (<code>registro_prove.csv</code>): il modello per annotare ogni prova di una skill.</li>
-        </ul>
-        <p>Si scarica l'archivio, lo si estrae e si apre la cartella del caso seguito nel capitolo: il libro indica quali file allegare a ogni richiesta e come controllare il risultato.</p>
-      </div>
-    </details>
-  </section>
 </main>
+
+<section class="blocco" id="materiali">
+  <div class="contenitore">
+    <h2>Materiali del libro</h2>
+    <div class="file-elenco">
+      <a class="file" href="primo_capitolo.pdf">
+        <div><h3>Il primo capitolo</h3><p>«Primo contatto con l'IA: provare prima di teorizzare», come nel libro stampato</p></div>
+        <span class="formato">PDF · 9 pagine</span><b aria-hidden="true">↓</b>
+      </a>
+      <a class="file" href="risposte.pdf">
+        <div><h3>Risposte alle domande di ripasso</h3><p>133 domande, capitolo per capitolo</p></div>
+        <span class="formato">PDF · 13 pagine</span><b aria-hidden="true">↓</b>
+      </a>
+      <a class="file" href="indice_dei_casi.pdf">
+        <div><h3>Indice dei casi</h3><p>60 casi, con le pagine dell'edizione stampata</p></div>
+        <span class="formato">PDF · 3 pagine</span><b aria-hidden="true">↓</b>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="blocco tinta" id="laboratori">
+  <div class="contenitore">
+    <h2>Laboratori</h2>
+    <div class="coppia">
+      <article>
+        <small>Capitolo 13</small>
+        <h3>Analizzare dati e scrivere codice</h3>
+        <p>Dalle risposte di un questionario a un grafico, fino a un elenco raccolto da un sito: l'archivio contiene il questionario e i dati per rifare i progetti del capitolo.</p>
+        <a class="azione" href="materiali_dati.zip">Scarica i dati <span class="peso">ZIP · 200 kB</span> ↓</a>
+        <details>
+          <summary>Che cosa contiene l'archivio</summary>
+          <p>Il questionario è simulato. Per i primi due progetti ci sono dati pubblici, con le licenze e la descrizione delle colonne; per il terzo, il programma scarica i dati sul PIL dalla Banca Mondiale; per il quarto, due copie (marzo e settembre) delle pagine web di un ateneo immaginario da cui estrarre un elenco.</p>
+        </details>
+      </article>
+      <article>
+        <small>Capitoli 14 e 15</small>
+        <h3>Lavorare con gli agenti</h3>
+        <p>Il confronto fra i consumi di due edifici, l'organizzazione di un incontro, le skill per lo studio: i file dei casi da affidare a un agente, con le soluzioni ragionate per confrontare i risultati.</p>
+        <a class="azione" href="materiali_agenti.zip">Scarica i file degli agenti <span class="peso">ZIP · 160 kB</span> ↓</a>
+        <details>
+          <summary>Contenuto e istruzioni per le prove</summary>
+          <p>I dati sono fittizi e gli esercizi si seguono anche con il solo libro; i riscontri sono soluzioni ragionate degli autori. Si estrae l'archivio e si apre la cartella del caso: il capitolo indica quali file allegare a ogni richiesta e come verificare il risultato.</p>
+          <ul>
+            <li><strong>Dossier</strong> (<code>dossier/</code>): cinque file sui consumi elettrici di due edifici, due soli dei quali servono al confronto, con la consegna e i risultati attesi.</li>
+            <li><strong>Studio</strong> (<code>studio/</code>): appunti e schede da confrontare con il programma d'esame, le richieste, i riscontri attesi e le skill per controllare i materiali e pianificare lo studio.</li>
+            <li><strong>Incontro</strong> (<code>incontro/</code>): i dati di un incontro da organizzare, il programma e il budget attesi, le skill per aggiornare il programma e controllare il budget.</li>
+            <li><strong>Città</strong> (<code>citta/</code>): due pacchetti di alloggio da confrontare, i riscontri sui costi e la skill per confrontare costi omogenei.</li>
+            <li><strong>Avvisi</strong> (<code>avvisi/</code>): quattro avvisi per gli studenti, l'archivio prima e dopo l'aggiornamento, il monitoraggio di una pagina pubblica e la skill per aggiornare gli avvisi.</li>
+            <li><strong>Quiz</strong> (<code>quiz/</code>): le richieste per preparare con un agente un quiz di ripasso, i riscontri attesi e il foglio per la prova con tre compagni.</li>
+            <li><strong>Istruzione nascosta</strong> (<code>istruzione_nascosta/</code>): una scheda sul ciclo dell'acqua, in PDF, con una riga invisibile che chiede all'assistente di chiudere il riassunto con una frase falsa, e il suo sorgente.</li>
+            <li><strong>Skill</strong> (<code>skill/</code>): le otto skill come cartelle con un file <code>SKILL.md</code>, da caricare in un'applicazione che le supporta.</li>
+            <li><strong>Registro delle prove</strong> (<code>registro_prove.csv</code>): il modello per annotare ogni prova di una skill.</li>
+          </ul>
+        </details>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="blocco" id="approfondimenti">
+  <div class="contenitore">
+    <h2>Approfondimenti</h2>
+    <div class="letture">
+      <a href="approfondimenti/#ch-storia"><small>Capitolo 4</small><strong>Dagli automi all'IA generativa</strong><b aria-hidden="true">→</b></a>
+      <a href="approfondimenti/#ch-token"><small>Capitolo 5</small><strong>Che cosa si calcola con i vettori delle parole</strong><b aria-hidden="true">→</b></a>
+      <a href="approfondimenti/#ch-generazione"><small>Capitolo 6</small><strong>Si può leggere il pensiero di un modello?</strong><b aria-hidden="true">→</b></a>
+      <a href="approfondimenti/#glossario"><small>Glossario</small><strong>Distillazione e neuralese</strong><b aria-hidden="true">→</b></a>
+    </div>
+  </div>
+</section>
+
+<section class="blocco tinta" id="autori">
+  <div class="contenitore">
+    <h2>Gli autori</h2>
+    <div class="coppia">
+      <article>
+        <h3>Paolo Buonanno</h3>
+        <p>È professore ordinario di Economia politica e direttore del Dipartimento di Scienze Economiche dell'Università degli Studi di Bergamo. Tiene corsi sull'IA generativa alla Scuola Nazionale dell'Amministrazione.</p>
+      </article>
+      <article>
+        <h3>Stefano Coniglio</h3>
+        <p>È professore associato di Informatica all'Università degli Studi di Bergamo e delegato del rettore per l'intelligenza artificiale. Ha insegnato all'Università di Southampton ed è stato fellow dell'Alan Turing Institute.</p>
+      </article>
+    </div>
+  </div>
+</section>
 
 <footer class="piede">
   <span><strong>Alfabetizzazione artificiale</strong> · Paolo Buonanno e Stefano Coniglio, 2026</span>
-  <span>Università degli Studi di Bergamo</span>
+  <a href="#">Torna in alto ↑</a>
 </footer>
 </body>
 </html>

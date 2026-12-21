@@ -65,39 +65,50 @@ h1.titolo .riga2 { display: block; font-size: clamp(3rem, 8vw, 5.4rem); color: v
 .rete { display: block; width: 100%; height: clamp(90px, 15vw, 190px); margin: .5rem 0 0; background: url("rete.jpg") center 30% / cover no-repeat; opacity: .85; pointer-events: none;
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
 
-/* Schede dei materiali */
-.sezione { padding: 1.5rem 0 1rem; }
-.sezione > h2 { font: 700 clamp(1.5rem, 3vw, 2rem)/1.15 var(--titoli); margin: 0 0 .4rem; }
-.sezione > p.guida { color: var(--grigio); margin: 0 0 1.6rem; max-width: 40rem; }
-.schede { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
-@media (max-width: 44rem) { .schede { grid-template-columns: 1fr; } }
-.scheda { position: relative; background: #fff; border: 1px solid var(--linea); border-radius: 14px; padding: 1.4rem 1.4rem 1.2rem; display: flex; flex-direction: column; box-shadow: 0 1px 0 rgba(35,31,32,.03); transition: transform .18s ease, box-shadow .18s ease, border-color .18s; }
-.scheda:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -18px rgba(35,31,32,.45); border-color: #dccfbf; }
-.scheda::before { content: ""; position: absolute; left: 1.4rem; top: 0; width: 2.2rem; height: 4px; border-radius: 0 0 3px 3px; background: var(--c, var(--rosso)); }
-.scheda .capitolo { font: 700 .74rem/1 var(--testo); letter-spacing: .14em; text-transform: uppercase; color: var(--c, var(--rosso)); margin: .3rem 0 .7rem; }
-.scheda h3 { font: 700 1.25rem/1.2 var(--titoli); margin: 0 0 .5rem; }
-.scheda p { margin: 0 0 1rem; color: var(--grigio); font-size: .97rem; }
-.scheda .azioni { margin-top: auto; display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; }
-.scheda .azioni a { font-weight: 700; text-decoration: none; color: var(--inchiostro); border-bottom: 2px solid var(--c, var(--rosso)); padding-bottom: 1px; }
-.scheda .azioni a:hover { color: var(--c, var(--rosso)); }
-.scheda .formato { font-weight: 400; color: var(--grigio); font-size: .85rem; }
-.scheda.viola { --c: var(--viola); }
-.scheda.blu { --c: var(--blu); }
-
-/* Dettagli dei pacchetti */
-details.contenuto { margin-top: 1.1rem; background: #fff; border: 1px solid var(--linea); border-radius: 12px; padding: 0 1.3rem; }
-details.contenuto summary { cursor: pointer; font-weight: 700; padding: 1rem 0; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
-details.contenuto summary::-webkit-details-marker { display: none; }
-details.contenuto summary::after { content: "+"; font: 700 1.3rem/1 var(--titoli); color: var(--rosso); transition: transform .2s; }
-details.contenuto[open] summary::after { transform: rotate(45deg); }
-details.contenuto > div { padding: 0 0 1.1rem; color: var(--inchiostro); }
-details.contenuto ul { padding-left: 1.1rem; margin: .4rem 0 .8rem; }
-details.contenuto li { margin: .3rem 0; }
+/* Le sezioni sotto l'apertura, nello stile della pagina proposta da Paolo */
+.blocco { background: #fff; padding: 3.4rem 0 4rem; }
+.blocco.tinta { background: #f9f7f4; }
+.contenitore { max-width: var(--largo); margin: 0 auto; padding: 0 1.25rem; }
+.blocco h2 { font: 700 clamp(2rem, 4vw, 2.5rem)/1.1 var(--titoli); letter-spacing: -.045em; margin: 0 0 1.6rem; }
+.blocco h3 { font: 700 1.45rem/1.23 var(--titoli); letter-spacing: -.03em; margin: 0; }
+.blocco small { display: block; font: 700 .8rem/1.2 var(--testo); letter-spacing: .07em; text-transform: uppercase; color: var(--rosso); }
+.file-elenco { border-bottom: 1px solid var(--linea); }
+.file { display: flex; align-items: center; gap: 1rem; padding: 1.4rem 0; border-top: 1px solid var(--linea); color: var(--inchiostro); text-decoration: none; }
+.file div { flex: 1 1 0; min-width: 0; }
+.file h3 { font-size: 1.3rem; }
+.file p { margin: .3rem 0 0; font-size: .9rem; color: var(--grigio); }
+.file .formato { margin-left: auto; font-size: .82rem; color: var(--grigio); white-space: nowrap; }
+.file b, .letture b { font: 700 1.55rem/1.05 var(--titoli); color: var(--rosso); padding: 0 .25rem; }
+.file b { border-bottom: 2px solid currentColor; }
+.file:hover, .letture a:hover { border-top-color: var(--rosso); color: var(--inchiostro); }
+.file:hover h3, .letture a:hover strong { color: var(--rosso); }
+.coppia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.2rem 4rem; }
+.coppia article small { margin-bottom: .6rem; }
+.coppia article h3 { margin-bottom: .6rem; }
+.coppia article p, .coppia details li { color: #454343; }
+#laboratori article > p { min-height: 4.8em; }
+.azione { display: inline-flex; align-items: center; gap: .5rem; color: var(--rosso); font-weight: 700; text-decoration: none; padding: .4rem 0; }
+.azione:hover { text-decoration: underline; color: var(--rosso-scuro); }
+.azione .peso { font-weight: 400; color: var(--grigio); font-size: .85rem; }
+.coppia details { margin-top: .9rem; border-top: 1px solid var(--linea); font-size: .95rem; }
+.coppia summary { list-style: none; font-weight: 700; padding-top: 1rem; cursor: pointer; }
+.coppia summary::-webkit-details-marker { display: none; }
+.coppia summary::before { content: "+"; color: var(--rosso); display: inline-block; width: 1.4em; font-weight: 700; }
+.coppia details[open] summary::before { content: "−"; }
+.coppia summary:hover { color: var(--rosso); }
+.coppia details ul { padding-left: 1.3em; }
+.coppia details li { margin: .6em 0; }
+.letture { border-bottom: 1px solid var(--linea); }
+.letture a { display: flex; align-items: center; gap: 1rem; padding: 1.15rem 0; border-top: 1px solid var(--linea); color: var(--inchiostro); text-decoration: none; }
+.letture small { width: 9rem; flex-shrink: 0; }
+.letture strong { flex: 1; font: 700 1.3rem/1.3 var(--titoli); letter-spacing: -.02em; }
 code { font: .88em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; background: var(--carta-2); padding: .08em .35em; border-radius: 4px; }
 
 /* Piede */
-footer.piede { max-width: var(--largo); margin: 3.5rem auto 0; padding: 1.6rem 1.25rem 2.5rem; border-top: 1px solid var(--linea); color: var(--grigio); font-size: .9rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; }
+footer.piede { max-width: var(--largo); margin: 0 auto; padding: 1.6rem 1.25rem 2.5rem; border-top: 1px solid var(--linea); color: var(--grigio); font-size: .9rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; }
 footer.piede strong { color: var(--inchiostro); }
+footer.piede a { color: var(--grigio); font-weight: 700; text-decoration: none; }
+footer.piede a:hover { color: var(--rosso); }
 
 /* Pagina degli approfondimenti */
 .testata { padding: clamp(2.2rem, 5vw, 3.6rem) 0 1.4rem; max-width: 46rem; }
@@ -143,12 +154,38 @@ article.lettura sup a, article.lettura a.cit { text-decoration: none; font: 700 
   .apertura { grid-template-columns: 1fr; text-align: left; }
   .apertura .copertina { max-width: 14rem; }
   .impaginato { grid-template-columns: 1fr; gap: 1rem; }
+  .coppia { grid-template-columns: 1fr; }
+  #laboratori article > p { min-height: 0; }
+  .file .formato { display: none; }
   .indice { position: static; max-height: none; border-left: 0; padding: 1rem 1.1rem; background: #fff; border: 1px solid var(--linea); border-radius: 12px; }
 }
 @media (max-width: 34rem) {
+  .barra { flex-wrap: wrap; row-gap: .7rem; }
+  .barra nav { width: 100%; justify-content: space-between; gap: .5rem; }
+  .barra nav a { font-size: .85rem; }
+  .letture a { display: grid; grid-template-columns: 1fr auto; gap: .2rem; }
+  .letture b { grid-column: 2; grid-row: 1 / 3; }
+  .letture strong { font-size: 1.1rem; }
   .barra nav { gap: .9rem; }
   .barra .filetto { display: none; }
   .barra { justify-content: space-between; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 @media print { .barra nav, .rete, .indice { display: none; } body { background: #fff; } }
+
+/* Approfondimenti nello stile «essay» della pagina proposta da Paolo: una colonna, serif, filetto rosso sopra ogni capitolo */
+body.pagina-lettura main { max-width: 50rem; }
+body.pagina-lettura .testata { max-width: none; padding-bottom: .6rem; }
+body.pagina-lettura .testata h1 { font-size: clamp(2.4rem, 6vw, 3.25rem); letter-spacing: -.05em; }
+body.pagina-lettura .impaginato { display: block; }
+body.pagina-lettura .indice { position: static; max-height: none; border: 0; border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); padding: 1rem 0 .6rem; margin: 1.2rem 0 2.6rem; background: none; border-radius: 0; }
+body.pagina-lettura .indice ol { columns: 2 18rem; column-gap: 2.5rem; }
+body.pagina-lettura .indice li { break-inside: avoid; }
+body.pagina-lettura .indice li.capitolo-voce { margin-top: .7rem; }
+body.pagina-lettura article.lettura { max-width: none; font: 400 1.125rem/1.65 Georgia, Charter, "Iowan Old Style", serif; overflow-wrap: anywhere; }
+body.pagina-lettura article.lettura h2 { font-size: 1.8rem; letter-spacing: -.03em; margin: 2.8rem 0 1.25rem; padding-top: 1.75rem; border-top: 3px solid var(--rosso); }
+body.pagina-lettura article.lettura h2:first-child { margin-top: 0; padding-top: 1.75rem; border-top: 3px solid var(--rosso); }
+body.pagina-lettura article.lettura a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--rosso); color: inherit; }
+body.pagina-lettura article.lettura .riquadro { background: #f9f7f4; border: 0; border-left: 3px solid var(--rosso); border-radius: 0; padding: .9rem 5% .2rem; }
+body.pagina-lettura article.lettura figure img { box-shadow: none; border-radius: 2px; }
+body.pagina-lettura footer.piede { max-width: 50rem; }
