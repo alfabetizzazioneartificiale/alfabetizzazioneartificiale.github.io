@@ -4,38 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Approfondimenti · Alfabetizzazione artificiale</title>
-<style>
-  :root { --bg:#fbfaf7; --fg:#1f2328; --muted:#5d636b; --accent:#1d4f91; --line:#d9d6cf; --box:#f1f0ea; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#16181c; --fg:#e6e4df; --muted:#a2a7ae; --accent:#8fb6f0; --line:#33373e; --box:#22252b; } }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 Georgia, "Times New Roman", serif; }
-  main { max-width:46rem; margin:0 auto; padding:2.5rem 1rem 4rem; }
-  h1 { font-size:1.9rem; line-height:1.2; margin:0 0 .4rem; }
-  h2 { font-size:1.35rem; margin:2.6rem 0 .5rem; border-bottom:1px solid var(--line); padding-bottom:.25rem; }
-  h3 { font-size:1.12rem; margin:1.8rem 0 .4rem; }
-  p.sub, .fonte { color:var(--muted); }
-  .fonte { font-size:.9rem; }
-  a { color:var(--accent); }
-  nav a { margin-right:1rem; }
-  .riquadro { background:var(--box); border-left:4px solid var(--accent); padding:.4rem 1rem; margin:1rem 0; border-radius:4px; }
-  .riquadro > p:first-child strong { font-family: system-ui, sans-serif; }
-  figure { margin:1.2rem 0; text-align:center; }
-  figure img { max-width:100%; height:auto; }
-  figcaption { font-size:.9rem; color:var(--muted); }
-  table { border-collapse:collapse; margin:1rem 0; }
-  td, th { border:1px solid var(--line); padding:.3rem .5rem; vertical-align:top; }
-  ol.rif { font-size:.9rem; }
-  footer { margin-top:3rem; color:var(--muted); font-size:.9rem; }
-</style>
+<meta name="theme-color" content="#fdf8f2">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../stile.css">
 </head>
 <body>
+<header class="barra">
+  <a class="marchio" href="../">Manuale</a>
+  <span class="filetto" aria-hidden="true"></span>
+  <nav aria-label="Sezioni del sito">
+    <a href="../">Materiali</a>
+    <a href="../approfondimenti/" aria-current="page">Approfondimenti</a>
+  </nav>
+</header>
 <main>
-<nav><a href="../">Materiali</a><a href="../approfondimenti/">Approfondimenti</a></nav>
-<h1>Approfondimenti</h1>
-<p class="sub">Le pagine a cui rimandano i capitoli 4, 5 e 6: altre tappe della storia dell’IA, con le parole dei pionieri e alcune immagini; che cosa si può calcolare con i vettori delle parole; se e come si possa leggere la catena di pensiero di un modello.</p>
-<ul><li><a href="#ch-storia">Capitolo 4, «Storia, immaginario e origini dell’intelligenza artificiale»</a></li><li><a href="#ch-token">Capitolo 5, «Token, linguaggio e finestra di contesto»</a></li><li><a href="#ch-generazione">Capitolo 6, «Come l’IA genera una risposta»</a></li><li><a href="#glossario">Dal glossario</a></li></ul>
-<h2 id="ch-storia">Capitolo 4, «Storia, immaginario e origini dell’intelligenza artificiale»</h2>
-<h2 id="prima-dei-computer">Prima dei computer</h2>
+<section class="testata"><p class="occhiello">Il sito del libro</p><h1>Approfondimenti</h1><p>Le pagine a cui rimandano i capitoli 4, 5 e 6: altre tappe della storia dell’IA, con le parole dei pionieri e alcune immagini; che cosa si può calcolare con i vettori delle parole; se e come si possa leggere la catena di pensiero di un modello.</p></section><div class="impaginato"><nav class="indice" aria-label="Indice della pagina"><p>In questa pagina</p><ol><li class="capitolo-voce"><a href="#ch-storia"><span class="n">4</span>Storia, immaginario e origini dell’intelligenza artificiale</a></li><li><a href="#prima-dei-computer">Prima dei computer</a></li><li><a href="#dartmouth-e-la-nascita-di-un-campo-di-ricerca">Dartmouth e la nascita di un campo di ricerca</a></li><li><a href="#05_storia_5-05_primi_programmi">Dalla sezione «I primi programmi e l’effetto ELIZA»</a></li><li><a href="#dai-sistemi-esperti-ai-dati">Dai sistemi esperti ai dati</a></li><li><a href="#il-ritorno-delle-reti-neurali">Il ritorno delle reti neurali</a></li><li><a href="#dai-transformer-allia-generativa">Dai Transformer all’IA generativa</a></li><li><a href="#una-linea-del-tempo-per-orientarsi">Una linea del tempo per orientarsi</a></li><li class="capitolo-voce"><a href="#ch-token"><span class="n">5</span>Token, linguaggio e finestra di contesto</a></li><li><a href="#06_token_6-3_fare_i_conti_con_le_parole">Dalla sezione «Dal token al numero»</a></li><li class="capitolo-voce"><a href="#ch-generazione"><span class="n">6</span>Come l’IA genera una risposta</a></li><li><a href="#07_generazione_7-9_leggere_il_pensiero">Dalla sezione «I modelli di ragionamento»</a></li><li class="capitolo-voce"><a href="#glossario">Due termini</a></li><li class="capitolo-voce"><a href="#fonti">Fonti</a></li></ol></nav><article class="lettura"><h2 id="ch-storia"><span class="cap">Capitolo 4</span>Storia, immaginario e origini dell’intelligenza artificiale</h2>
+<h3 id="prima-dei-computer">Prima dei computer</h3>
 <p>Accanto all’immaginazione vi furono realizzazioni meccaniche. Nel XIII secolo Al-Jazari descrisse dispositivi idraulici e automi capaci di eseguire sequenze di movimenti. Nel Rinascimento Leonardo da Vinci studiò meccanismi per un cavaliere artificiale. Nel Settecento Pierre Jaquet-Droz e i suoi collaboratori realizzarono automi capaci di scrivere, disegnare e suonare. In questi casi la sequenza dell’azione era organizzata attraverso la costruzione del meccanismo.</p>
 <figure data-latex-placement="htbp">
 <div class="minipage">
@@ -48,7 +32,7 @@
 </div>
 </figure>
 
-<h2 id="dartmouth-e-la-nascita-di-un-campo-di-ricerca">Dartmouth e la nascita di un campo di ricerca</h2>
+<h3 id="dartmouth-e-la-nascita-di-un-campo-di-ricerca">Dartmouth e la nascita di un campo di ricerca</h3>
 <p>Nell’estate del 1956 si svolse al Dartmouth College un incontro di ricerca considerato una tappa fondativa dell’IA. L’espressione <em>artificial intelligence</em> compariva già nella proposta del 1955 firmata da John McCarthy, Marvin Minsky, Nathaniel Rochester e Claude Shannon [1]. La proposta partiva da una congettura ambiziosa, che il riquadro seguente riporta con le parole dei firmatari, accanto a quelle con cui Turing aveva aperto il suo articolo.</p>
 <div class="riquadro">
 <p><strong>Le parole delle fonti</strong></p>
@@ -65,16 +49,16 @@
 </div>
 <p>L’incontro contribuì a dare un nome e un programma riconoscibile a problemi che erano stati affrontati in sedi diverse, senza produrre una soluzione generale. Rappresentare conoscenze, trattare il linguaggio, migliorare le prestazioni di un programma e costruire forme di ragionamento diventavano parti di un campo comune, anche se restavano aperte molte divergenze.</p>
 
-<h3>Dalla sezione «I primi programmi e l’effetto ELIZA»</h3>
+<h3 id="05_storia_5-05_primi_programmi">Dalla sezione «I primi programmi e l’effetto ELIZA»</h3>
 <p>Fra gli anni Cinquanta e Sessanta furono realizzati programmi che dimostravano teoremi, giocavano a dama o a scacchi e affrontavano problemi di traduzione. Il Logic Theorist di Allen Newell, Cliff Shaw e Herbert Simon, descritto nel 1956, dimostrava teoremi di logica tratti dai <em>Principia Mathematica</em> di Whitehead e Russell [2]. Il programma per la dama di Arthur Samuel migliorava imparando dalle partite giocate; l’articolo del 1959 in cui Samuel lo descrisse portava nel titolo l’espressione <em>machine learning</em>, apprendimento automatico, e contribuì a diffonderla [3]. Questi risultati mostravano che il computer poteva operare su simboli e strutture, oltre che su numeri. Il passaggio da un ambiente controllato a problemi aperti restava però impegnativo.</p>
 
-<h2 id="dai-sistemi-esperti-ai-dati">Dai sistemi esperti ai dati</h2>
+<h3 id="dai-sistemi-esperti-ai-dati">Dai sistemi esperti ai dati</h3>
 <figure data-latex-placement="htbp">
 <img src="img/deep-blue.jpg" />
 <p>Deep Blue esposto al Computer History Museum di Mountain View. Foto di Anton Chiang, CC BY 2.0.</p>
 </figure>
 
-<h2 id="il-ritorno-delle-reti-neurali">Il ritorno delle reti neurali</h2>
+<h3 id="il-ritorno-delle-reti-neurali">Il ritorno delle reti neurali</h3>
 <p>Per capire il ritorno delle reti neurali, la tradizione che il capitolo 3 chiama connessionista, bisogna partire dal loro declino. Fra le cause del primo inverno si cita spesso <em>Perceptrons</em>, il libro pubblicato nel 1969 da Marvin Minsky e Seymour Papert. Il libro mostrava i limiti delle reti con un solo strato di connessioni modificabili, come il Perceptron di Frank Rosenblatt, descritto nel 1958 [4]: non possono calcolare, per esempio, lo «o esclusivo», la funzione che vale vero quando è vera una sola di due condizioni [5, 6]. La lettura secondo cui il libro avesse dimostrato l’inutilità delle reti neurali fu però in parte una ricostruzione successiva, e la ricerca su queste reti continuò [6].</p>
 <figure data-latex-placement="htbp">
 <img src="img/perceptron-mark-i.jpg" />
@@ -86,14 +70,14 @@
 <p>Nel marzo 2016 AlphaGo, sviluppato da DeepMind, sconfisse Lee Sedol, uno dei più importanti campioni di Go, per quattro partite a una. Il sistema combinava reti neurali con procedure di ricerca. Le reti avevano imparato prima da partite di giocatori esperti, poi con l’<strong>apprendimento per rinforzo</strong>, in cui un sistema migliora in base all’esito delle proprie azioni: qui, le partite giocate contro sé stesso [12]. Nel Go il numero di possibili sviluppi rende impraticabile esaminarli tutti; occorre selezionare e valutare continuazioni promettenti.</p>
 <p>Nel 2024 il premio Nobel per la fisica è andato a John Hopfield e Geoffrey Hinton per scoperte e invenzioni fondamentali che rendono possibile l’apprendimento automatico con reti neurali artificiali [13]. Metà del premio per la chimica è andata a Demis Hassabis e John Jumper, di Google DeepMind, per la previsione della struttura delle proteine con un modello di IA, AlphaFold2; l’altra metà a David Baker, per la progettazione di nuove proteine al calcolatore [14].</p>
 
-<h2 id="dai-transformer-allia-generativa">Dai Transformer all’IA generativa</h2>
+<h3 id="dai-transformer-allia-generativa">Dai Transformer all’IA generativa</h3>
 <p>Nel 2017 il lavoro <em>Attention Is All You Need</em> introdusse l’architettura Transformer [15]. Il meccanismo dell’attenzione consentiva di costruire rappresentazioni delle parti di una sequenza tenendo conto delle loro relazioni. Il modello fu presentato nel contesto della traduzione, ma la sua struttura divenne importante per sviluppi successivi nell’elaborazione del linguaggio e di altri contenuti.</p>
 <p>Per collocare questa tappa nella storia basta capire, senza le formule dell’attenzione, che cambiò il modo di organizzare l’elaborazione delle sequenze e rese possibile sfruttare efficacemente il calcolo parallelo durante l’addestramento. I capitoli 5 e 6 riprenderanno il rapporto fra rappresentazione del testo, contesto e generazione della risposta.</p>
 <p>Nel 2019 OpenAI presentò GPT-2, un Transformer con 1,5 miliardi di parametri, più di dieci volte il modello che lo precedeva, addestrato a prevedere la parola successiva su 40 GB di testi tratti da oltre otto milioni di pagine web. Senza esempi specifici rispondeva già a domande su un brano, e i risultati crescevano con regolarità all’aumentare delle dimensioni; gli autori notavano che il modello non aveva ancora finito di imparare dai suoi dati [16]. Era la scommessa che avrebbe guidato gli anni seguenti: modelli più grandi, più dati, più calcolo.</p>
 <p>L’IA generativa comprende sistemi che producono contenuti come testi, immagini, audio o codice. La generazione non nasce con i Transformer, ma i progressi di questa famiglia di modelli contribuirono alla diffusione di capacità linguistiche più ampie. Nel 2020 GPT-3 mostrò come un modello linguistico di grandi dimensioni potesse affrontare compiti diversi a partire da istruzioni ed esempi forniti nel testo, senza un nuovo addestramento specifico per ogni richiesta [17].</p>
 <p>Oltre alla dimensione dei modelli, contribuivano al comportamento dell’assistente l’addestramento a seguire istruzioni, le valutazioni delle risposte [18] e il modo di presentare le funzioni agli utenti. Per comprenderlo è necessario distinguere il modello dall’applicazione, come abbiamo visto nel capitolo 3.</p>
 
-<h2 id="una-linea-del-tempo-per-orientarsi">Una linea del tempo per orientarsi</h2>
+<h3 id="una-linea-del-tempo-per-orientarsi">Una linea del tempo per orientarsi</h3>
 <p>La figura <a href="#fig:linea-tempo" data-reference-type="ref" data-reference="fig:linea-tempo">1</a> dispone le tappe del capitolo sulle due strade descritte nel capitolo 3, quella simbolica e quella connessionista, con i due inverni dell’IA.</p>
 <figure id="fig:linea-tempo" data-latex-placement="tp">
 <img src="img/linea-del-tempo.png" />
@@ -108,16 +92,16 @@
 <p>Nel 1997 Deep Blue batté Kasparov a scacchi. Che cosa ne seguiva per un programma che traduce dall’inglese all’italiano, e che cosa no? Discutine con un compagno prima di leggere il riscontro.</p>
 </div>
 
-<h2 id="ch-token">Capitolo 5, «Token, linguaggio e finestra di contesto»</h2>
-<h3>Dalla sezione «Dal token al numero»</h3>
+<h2 id="ch-token"><span class="cap">Capitolo 5</span>Token, linguaggio e finestra di contesto</h2>
+<h3 id="06_token_6-3_fare_i_conti_con_le_parole">Dalla sezione «Dal token al numero»</h3>
 <div class="riquadro">
 <p><strong>Fare i conti con le parole</strong></p>
 <p>Nel 2013 Tomas Mikolov e alcuni colleghi di Google mostrarono che con i vettori di parole inglesi appresi da grandi quantità di testo si possono fare calcoli (capitolo 4). Al vettore di <em>king</em> (re) si sottrae quello di <em>man</em> (uomo) e si aggiunge quello di <em>woman</em> (donna): fra le altre parole, la più vicina al risultato è <em>queen</em> (regina). Allo stesso modo <em>Paris</em> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math> <em>France</em> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math> <em>Italy</em> porta vicino a <em>Rome</em> [11]. Almeno in parte, le relazioni fra le parole diventano direzioni fra i vettori.</p>
 <p>Due cautele. Il calcolo riesce per alcune relazioni e non per altre: negli esempi pubblicati dagli stessi autori, che ne stimavano l’esattezza intorno al 60%, Mozart diventa un violinista e il piatto tipico della Francia sono le tapas. Inoltre la parola più vicina si cerca escludendo quelle di partenza: se le si lascia in gara, il risultato è spesso una di loro, e sulle domande di prova di Mikolov le risposte esatte scendono dal 71% al 21% [19]. I vettori portano davvero informazione sul significato, ma per leggerla bisogna sapere come è stata misurata.</p>
 </div>
 
-<h2 id="ch-generazione">Capitolo 6, «Come l’IA genera una risposta»</h2>
-<h3>Dalla sezione «I modelli di ragionamento»</h3>
+<h2 id="ch-generazione"><span class="cap">Capitolo 6</span>Come l’IA genera una risposta</h2>
+<h3 id="07_generazione_7-9_leggere_il_pensiero">Dalla sezione «I modelli di ragionamento»</h3>
 <div class="riquadro">
 <p><strong>Approfondimento: si può leggere il pensiero di un modello?</strong></p>
 <p>La catena di pensiero non sempre si vede. Alcuni fornitori, come OpenAI, non mostrano all’utente la catena originale, ma al più un riassunto generato. Presentando o1, OpenAI ha spiegato di aver deciso di non mostrarla «dopo aver valutato più fattori, fra cui l’esperienza degli utenti, il vantaggio competitivo e la possibilità di monitorare la catena di pensiero» [20]. Monitorare significa leggere la catena per cogliere i segni di un comportamento indesiderato, per esempio un tentativo di manipolare l’utente. Perché il controllo funzioni, il modello deve poter scrivere la catena liberamente, senza essere addestrato a renderla conforme alle regole o gradita agli utenti; per la stessa ragione la catena può contenere ciò che il fornitore non vuole mostrare così com’è.</p>
@@ -125,13 +109,17 @@
 <p>Finché la catena è scritta in parole, offre ai ricercatori una finestra, sia pure imperfetta, sul lavoro del modello. Alcune ricerche esplorano modelli che ragionano direttamente in vettori interni: invece di tradurre ogni passaggio in parole, il modello riceve di nuovo il proprio stato interno e prosegue da lì [23]. Per una «lingua» di vettori che non sappiamo leggere si usa il termine <em>neuralese</em>, coniato nel 2017 per i messaggi numerici che si scambiavano sistemi addestrati a cooperare [24] e oggi usato, informalmente, anche per questo modo di ragionare. Un ampio gruppo di ricercatori ha definito la possibilità di leggere la catena di pensiero un’opportunità «nuova e fragile» per la sicurezza: i modelli che ragionano in vettori ridurrebbero ciò che possiamo vedere, e anche certe scelte di addestramento potrebbero rendere la catena meno fedele al modo in cui il modello arriva alle sue decisioni [25].</p>
 </div>
 
-<h2 id="glossario">Dal glossario</h2>
+<h2 id="glossario"><span class="cap">Dal glossario</span>Due termini</h2>
 <p>Addestramento di un modello, spesso più piccolo, perché imiti le risposte di un modello più capace: le risposte del secondo diventano i dati di addestramento del primo.</p>
 <p>Termine informale per un ragionamento che un modello svolgerebbe in vettori interni invece che in parole leggibili. Se i modelli ragionassero così, la catena di pensiero che oggi si può leggere non sarebbe più disponibile.</p>
 
-<h2>Fonti</h2><ol class="rif"><li>McCarthy, John, Minsky, Marvin L., Rochester, Nathaniel, Shannon, Claude E., 2006, <em>A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence, August 31, 1955</em></li><li>Newell, Allen, Simon, Herbert A., 1956, <em>The Logic Theory Machine: A Complex Information Processing System</em></li><li>Samuel, Arthur L., 1959, <em>Some Studies in Machine Learning Using the Game of Checkers</em></li><li>Rosenblatt, Frank, 1958, <em>The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain</em></li><li>Minsky, Marvin, Papert, Seymour A., <em>Perceptrons: An Introduction to Computational Geometry</em></li><li>Olazaran, Mikel, 1996, <em>A Sociological Study of the Official History of the Perceptrons Controversy</em></li><li>Hopfield, John J., 1982, <em>Neural Networks and Physical Systems with Emergent Collective Computational Abilities</em></li><li>Rumelhart, David E., Hinton, Geoffrey E., Williams, Ronald J., 1986, <em>Learning Representations by Back-Propagating Errors</em></li><li>Schmidhuber, Jürgen, 2015, <em>Deep Learning in Neural Networks: An Overview</em></li><li>Krizhevsky, Alex, Sutskever, Ilya, Hinton, Geoffrey E., 2012, <em>ImageNet Classification with Deep Convolutional Neural Networks</em></li><li>Mikolov, Tomas, Chen, Kai, Corrado, Greg, Dean, Jeffrey, 2013, <em>Efficient Estimation of Word Representations in Vector Space</em></li><li>Silver, David, Huang, Aja, Maddison, Chris J., Guez, Arthur, Sifre, Laurent, van den Driessche, George, others, 2016, <em>Mastering the Game of Go with Deep Neural Networks and Tree Search</em></li><li>Accademia reale svedese delle scienze, 2024, <em>The Nobel Prize in Physics 2024: Press Release</em>, <a href="https://www.nobelprize.org/prizes/physics/2024/press-release/">https://www.nobelprize.org/prizes/physics/2024/press-release/</a></li><li>Accademia reale svedese delle scienze, 2024, <em>The Nobel Prize in Chemistry 2024: Press Release</em>, <a href="https://www.nobelprize.org/prizes/chemistry/2024/press-release/">https://www.nobelprize.org/prizes/chemistry/2024/press-release/</a></li><li>Vaswani, Ashish, Shazeer, Noam, Parmar, Niki, Uszkoreit, Jakob, Jones, Llion, Gomez, Aidan N., Kaiser, Lukasz, Polosukhin, Illia, 2017, <em>Attention Is All You Need</em></li><li>Radford, Alec, Wu, Jeffrey, Child, Rewon, Luan, David, Amodei, Dario, Sutskever, Ilya, 2019, <em>Language Models Are Unsupervised Multitask Learners</em></li><li>Brown, Tom B., Mann, Benjamin, Ryder, Nick, others, 2020, <em>Language Models Are Few-Shot Learners</em></li><li>Ouyang, Long, Wu, Jeff, Jiang, Xu, Almeida, Diogo, Wainwright, Carroll L., Mishkin, Pamela, Zhang, Chong, Agarwal, Sandhini, Slama, Katarina, Ray, Alex, Schulman, John, Hilton, Jacob, Kelton, Fraser, Miller, Luke, Simens, Maddie, Askell, Amanda, Welinder, Peter, Christiano, Paul, Leike, Jan, Lowe, Ryan, 2022, <em>Training Language Models to Follow Instructions with Human Feedback</em></li><li>Nissim, Malvina, van Noord, Rik, van der Goot, Rob, 2020, <em>Fair Is Better than Sensational: Man Is to Doctor as Woman Is to Doctor</em></li><li>OpenAI, 2024, <em>Learning to Reason with LLMs</em>, <a href="https://openai.com/index/learning-to-reason-with-llms/">https://openai.com/index/learning-to-reason-with-llms/</a></li><li>Hinton, Geoffrey, Vinyals, Oriol, Dean, Jeff, 2015, <em>Distilling the Knowledge in a Neural Network</em></li><li>Guo, Daya, Yang, Dejian, Zhang, Haowei, Song, Junxiao, Wang, Peiyi, Zhu, Qihao, others, 2025, <em>DeepSeek-R1 Incentivizes Reasoning in LLMs through Reinforcement Learning</em></li><li>Hao, Shibo, Sukhbaatar, Sainbayar, Su, DiJia, Li, Xian, Hu, Zhiting, Weston, Jason, Tian, Yuandong, 2025, <em>Training Large Language Models to Reason in a Continuous Latent Space</em></li><li>Andreas, Jacob, Dragan, Anca, Klein, Dan, 2017, <em>Translating Neuralese</em></li><li>Korbak, Tomek, Balesni, Mikita, Barnes, Elizabeth, Bengio, Yoshua, others, 2025, <em>Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety</em>, <a href="https://arxiv.org/abs/2507.11473">https://arxiv.org/abs/2507.11473</a></li></ol>
+<h2 id="fonti"><span class="cap">Per verificare</span>Fonti</h2><ol class="rif"><li>McCarthy, John, Minsky, Marvin L., Rochester, Nathaniel, Shannon, Claude E., 2006, <em>A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence, August 31, 1955</em></li><li>Newell, Allen, Simon, Herbert A., 1956, <em>The Logic Theory Machine: A Complex Information Processing System</em></li><li>Samuel, Arthur L., 1959, <em>Some Studies in Machine Learning Using the Game of Checkers</em></li><li>Rosenblatt, Frank, 1958, <em>The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain</em></li><li>Minsky, Marvin, Papert, Seymour A., <em>Perceptrons: An Introduction to Computational Geometry</em></li><li>Olazaran, Mikel, 1996, <em>A Sociological Study of the Official History of the Perceptrons Controversy</em></li><li>Hopfield, John J., 1982, <em>Neural Networks and Physical Systems with Emergent Collective Computational Abilities</em></li><li>Rumelhart, David E., Hinton, Geoffrey E., Williams, Ronald J., 1986, <em>Learning Representations by Back-Propagating Errors</em></li><li>Schmidhuber, Jürgen, 2015, <em>Deep Learning in Neural Networks: An Overview</em></li><li>Krizhevsky, Alex, Sutskever, Ilya, Hinton, Geoffrey E., 2012, <em>ImageNet Classification with Deep Convolutional Neural Networks</em></li><li>Mikolov, Tomas, Chen, Kai, Corrado, Greg, Dean, Jeffrey, 2013, <em>Efficient Estimation of Word Representations in Vector Space</em></li><li>Silver, David, Huang, Aja, Maddison, Chris J., Guez, Arthur, Sifre, Laurent, van den Driessche, George, others, 2016, <em>Mastering the Game of Go with Deep Neural Networks and Tree Search</em></li><li>Accademia reale svedese delle scienze, 2024, <em>The Nobel Prize in Physics 2024: Press Release</em>, <a href="https://www.nobelprize.org/prizes/physics/2024/press-release/">https://www.nobelprize.org/prizes/physics/2024/press-release/</a></li><li>Accademia reale svedese delle scienze, 2024, <em>The Nobel Prize in Chemistry 2024: Press Release</em>, <a href="https://www.nobelprize.org/prizes/chemistry/2024/press-release/">https://www.nobelprize.org/prizes/chemistry/2024/press-release/</a></li><li>Vaswani, Ashish, Shazeer, Noam, Parmar, Niki, Uszkoreit, Jakob, Jones, Llion, Gomez, Aidan N., Kaiser, Lukasz, Polosukhin, Illia, 2017, <em>Attention Is All You Need</em></li><li>Radford, Alec, Wu, Jeffrey, Child, Rewon, Luan, David, Amodei, Dario, Sutskever, Ilya, 2019, <em>Language Models Are Unsupervised Multitask Learners</em></li><li>Brown, Tom B., Mann, Benjamin, Ryder, Nick, others, 2020, <em>Language Models Are Few-Shot Learners</em></li><li>Ouyang, Long, Wu, Jeff, Jiang, Xu, Almeida, Diogo, Wainwright, Carroll L., Mishkin, Pamela, Zhang, Chong, Agarwal, Sandhini, Slama, Katarina, Ray, Alex, Schulman, John, Hilton, Jacob, Kelton, Fraser, Miller, Luke, Simens, Maddie, Askell, Amanda, Welinder, Peter, Christiano, Paul, Leike, Jan, Lowe, Ryan, 2022, <em>Training Language Models to Follow Instructions with Human Feedback</em></li><li>Nissim, Malvina, van Noord, Rik, van der Goot, Rob, 2020, <em>Fair Is Better than Sensational: Man Is to Doctor as Woman Is to Doctor</em></li><li>OpenAI, 2024, <em>Learning to Reason with LLMs</em>, <a href="https://openai.com/index/learning-to-reason-with-llms/">https://openai.com/index/learning-to-reason-with-llms/</a></li><li>Hinton, Geoffrey, Vinyals, Oriol, Dean, Jeff, 2015, <em>Distilling the Knowledge in a Neural Network</em></li><li>Guo, Daya, Yang, Dejian, Zhang, Haowei, Song, Junxiao, Wang, Peiyi, Zhu, Qihao, others, 2025, <em>DeepSeek-R1 Incentivizes Reasoning in LLMs through Reinforcement Learning</em></li><li>Hao, Shibo, Sukhbaatar, Sainbayar, Su, DiJia, Li, Xian, Hu, Zhiting, Weston, Jason, Tian, Yuandong, 2025, <em>Training Large Language Models to Reason in a Continuous Latent Space</em></li><li>Andreas, Jacob, Dragan, Anca, Klein, Dan, 2017, <em>Translating Neuralese</em></li><li>Korbak, Tomek, Balesni, Mikita, Barnes, Elizabeth, Bengio, Yoshua, others, 2025, <em>Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety</em>, <a href="https://arxiv.org/abs/2507.11473">https://arxiv.org/abs/2507.11473</a></li></ol>
 <p class="fonte">Le immagini vengono da Wikimedia Commons e dal Metropolitan Museum of Art; autori e licenze sono nelle didascalie.</p>
-<footer><p>Alfabetizzazione artificiale, di Paolo Buonanno e Stefano Coniglio (Università degli Studi di Bergamo), 2026.</p></footer>
+<a class="torna" href="../">← Torna ai materiali</a></article></div>
 </main>
+<footer class="piede">
+  <span><strong>Alfabetizzazione artificiale</strong> · Paolo Buonanno e Stefano Coniglio, 2026</span>
+  <span>Università degli Studi di Bergamo</span>
+</footer>
 </body>
 </html>

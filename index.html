@@ -3,80 +3,108 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alfabetizzazione artificiale: i materiali del libro</title>
-<style>
-  :root {
-    --bg: #fbfaf7; --fg: #1f2328; --muted: #5d636b; --accent: #1d4f91; --line: #d9d6cf; --note: #fff4d6;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #16181c; --fg: #e6e4df; --muted: #a2a7ae; --accent: #8fb6f0; --line: #33373e; --note: #3a3220; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 Georgia, "Times New Roman", serif; }
-  main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
-  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .4rem; }
-  h2 { font-size: 1.25rem; margin: 2.2rem 0 .5rem; border-bottom: 1px solid var(--line); padding-bottom: .25rem; }
-  p.sub { color: var(--muted); margin-top: 0; }
-  a { color: var(--accent); }
-  .bozza { background: var(--note); border: 1px solid var(--line); padding: .6rem .9rem; border-radius: 6px; font-size: .95rem; }
-  .scarica { display: inline-block; margin: 1rem 0; padding: .6rem 1.1rem; border: 2px solid var(--accent); border-radius: 6px; text-decoration: none; font-weight: bold; }
-  ul { padding-left: 1.2rem; }
-  li { margin: .2rem 0; }
-  code { font-size: .92em; }
-  nav a { margin-right:1rem; }
-  img.copertina { float: right; width: 9.5rem; height: auto; margin: 0 0 1rem 1.2rem; box-shadow: 0 3px 14px rgba(0,0,0,.18); }
-  @media (max-width: 34rem) { img.copertina { float: none; display: block; margin: 0 auto 1.2rem; width: 60%; } }
-  footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
-</style>
+<title>Alfabetizzazione artificiale · il sito del libro</title>
+<meta name="description" content="I materiali di «Alfabetizzazione artificiale. Un manuale per comprendere e usare l'intelligenza artificiale», di Paolo Buonanno e Stefano Coniglio: risposte alle domande di ripasso, indice dei casi, approfondimenti e file delle attività.">
+<meta property="og:title" content="Alfabetizzazione artificiale">
+<meta property="og:description" content="Un manuale per comprendere e usare l'intelligenza artificiale: i materiali del libro.">
+<meta property="og:image" content="https://alfabetizzazioneartificiale.github.io/copertina_piccola.jpg">
+<meta name="theme-color" content="#fdf8f2">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="font/DMSans_700Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stile.css">
 </head>
 <body>
+<header class="barra">
+  <a class="marchio" href="./">Manuale</a>
+  <span class="filetto" aria-hidden="true"></span>
+  <nav aria-label="Sezioni del sito">
+    <a href="./" aria-current="page">Materiali</a>
+    <a href="approfondimenti/">Approfondimenti</a>
+  </nav>
+</header>
+
 <main>
-  <nav><a href="./">Materiali</a><a href="approfondimenti/">Approfondimenti</a></nav>
-  <a href="copertina.png"><img class="copertina" src="copertina_piccola.jpg" alt="La copertina del libro" width="480" height="679"></a>
-  <h1>Alfabetizzazione artificiale</h1>
-  <p class="sub">Dialogare con l'IA. Un manuale per comprendere e usare l'intelligenza artificiale, di Paolo Buonanno e Stefano Coniglio (Università degli Studi di Bergamo)</p>
-  <p>Questo sito accompagna il libro e raccoglie i materiali a cui il libro rimanda:</p>
-  <ul>
-    <li><a href="#ripasso">le risposte alle domande di ripasso e l'indice dei casi</a>, in PDF;</li>
-    <li><a href="approfondimenti/">gli approfondimenti</a> richiamati dai capitoli 4, 5 e 6;</li>
-    <li><a href="#dati">i file del capitolo 13</a>, sull'analisi dei dati e sul codice;</li>
-    <li><a href="#agenti">i file degli agenti</a>, per i capitoli 14 e 15.</li>
-  </ul>
+  <section class="apertura">
+    <a class="copertina" href="copertina.png" aria-label="La copertina del libro, a grandezza piena">
+      <img src="copertina_piccola.jpg" alt="Copertina di «Alfabetizzazione artificiale», di Paolo Buonanno e Stefano Coniglio" width="560" height="804">
+    </a>
+    <div>
+      <p class="occhiello">Il sito del libro</p>
+      <h1 class="titolo"><span class="riga1">Alfabetizzazione</span><span class="riga2">artificiale</span></h1>
+      <hr class="trattino">
+      <p class="sottotitolo">Un manuale per comprendere e usare l'intelligenza artificiale</p>
+      <p class="autori">Paolo Buonanno · Stefano Coniglio<span>Università degli Studi di Bergamo</span></p>
+      <div class="pulsanti">
+        <a class="pulsante pieno" href="risposte.pdf">Risposte alle domande di ripasso <small>PDF</small></a>
+        <a class="pulsante" href="indice_dei_casi.pdf">Indice dei casi <small>PDF</small></a>
+      </div>
+    </div>
+  </section>
 
-  <h2 id="ripasso">Risposte e indice dei casi</h2>
-  <p>Le risposte alle domande di ripasso che chiudono ogni capitolo, e l'indice dei casi raccontati nel libro, con i numeri di pagina dell'edizione cartacea.</p>
-  <ul>
-    <li><a href="risposte.pdf">Risposte alle domande di ripasso (PDF)</a></li>
-    <li><a href="indice_dei_casi.pdf">Indice dei casi (PDF)</a></li>
-  </ul>
+  <div class="rete" role="presentation"></div>
 
-  <h2 id="dati">Analizzare dati e scrivere codice</h2>
-  <p>I file del capitolo 13, con la descrizione delle colonne: il questionario, fittizio; due raccolte di dati veri e pubblici per i primi due progetti finali, con le loro licenze; e, per il quarto, le pagine salvate del sito di un ateneo inventato, in due copie, da cui raccogliere un elenco con un programma. La dashboard del PIL, il terzo progetto, scarica i suoi dati dalla Banca Mondiale.</p>
-  <p><a class="scarica" href="materiali_dati.zip">Scarica i dati (.zip)</a></p>
+  <section class="sezione" id="materiali">
+    <h2>I materiali a cui il libro rimanda</h2>
+    <p class="guida">Le risposte e l'indice dei casi completano il volume; gli approfondimenti e i file delle attività accompagnano i capitoli che li citano. I numeri di pagina si riferiscono all'edizione cartacea.</p>
 
-  <h2 id="agenti">I file degli agenti</h2>
-  <p>I testi iniziali dei casi, le istruzioni delle skill e i riscontri attesi dei capitoli 14 e 15. Tutti i dati sono fittizi e non riguardano persone, scuole o città reali. Il libro contiene tutti i dati necessari per seguire gli esercizi anche senza questi file. I riscontri sono soluzioni ragionate, non trascrizioni di sessioni con un prodotto.</p>
-  <a class="scarica" href="materiali_agenti.zip">Scarica tutti i materiali (.zip)</a>
-  <h3>Che cosa contiene</h3>
-  <ul>
-    <li><strong>Dossier</strong> (<code>dossier/</code>): il caso del capitolo sugli agenti, una cartella di cinque file sui consumi elettrici di due edifici, due soli dei quali servono al confronto, con la consegna e i risultati attesi.</li>
-    <li><strong>Studio</strong> (<code>studio/</code>): appunti e schede da confrontare con il programma d'esame, le richieste del caso, i riscontri attesi e le skill per controllare i materiali e pianificare lo studio.</li>
-    <li><strong>Incontro</strong> (<code>incontro/</code>): i dati iniziali di un incontro da organizzare, il programma e il budget attesi, le skill per aggiornare il programma e controllare il budget.</li>
-    <li><strong>Città</strong> (<code>citta/</code>): due pacchetti di alloggio da confrontare, i riscontri sui costi e la skill per confrontare costi omogenei.</li>
-    <li><strong>Avvisi</strong> (<code>avvisi/</code>): quattro avvisi per gli studenti, l'archivio prima e dopo l'aggiornamento, il monitoraggio di una pagina pubblica e la skill per aggiornare gli avvisi.</li>
-    <li><strong>Quiz</strong> (<code>quiz/</code>): le richieste per preparare con un agente le domande e la pagina di un quiz di ripasso, i riscontri attesi sugli appunti del caso Studio e il foglio per la prova con tre compagni.</li>
-    <li><strong>Istruzione nascosta</strong> (<code>istruzione_nascosta/</code>): una scheda di ripasso sul ciclo dell'acqua, in PDF, con una riga invisibile che chiede all'assistente di chiudere il riassunto con una frase falsa, e il sorgente LaTeX da cui si rifà.</li>
-    <li><strong>Skill</strong> (<code>skill/</code>): le otto skill come cartelle con un file <code>SKILL.md</code>, da caricare in un'applicazione che le supporta.</li>
-    <li><strong>Registro delle prove</strong> (<code>registro_prove.csv</code>): il modello di registro per annotare ogni prova di una skill.</li>
-  </ul>
+    <div class="schede">
+      <div class="scheda">
+        <p class="capitolo">Tutti i capitoli</p>
+        <h3>Risposte e indice dei casi</h3>
+        <p>Le risposte alle domande di ripasso che chiudono ogni capitolo, e l'elenco dei casi raccontati nel libro, con la pagina in cui compaiono.</p>
+        <div class="azioni">
+          <a href="risposte.pdf">Risposte <span class="formato">PDF</span></a>
+          <a href="indice_dei_casi.pdf">Indice dei casi <span class="formato">PDF</span></a>
+        </div>
+      </div>
 
-  <h3>Come usarli</h3>
-  <p>Si scarica l'archivio, lo si estrae e si apre la cartella del caso seguito nel capitolo. Le istruzioni del libro indicano quali file allegare a ogni richiesta e come controllare il risultato.</p>
+      <div class="scheda viola">
+        <p class="capitolo">Capitoli 4, 5 e 6</p>
+        <h3>Approfondimenti</h3>
+        <p>Altre tappe della storia dell'IA, con le parole dei pionieri e alcune immagini; che cosa si calcola con i vettori delle parole; se si possa leggere la catena di pensiero di un modello.</p>
+        <div class="azioni"><a href="approfondimenti/">Leggi gli approfondimenti</a></div>
+      </div>
 
+      <div class="scheda blu" id="dati">
+        <p class="capitolo">Capitolo 13</p>
+        <h3>Analizzare dati e scrivere codice</h3>
+        <p>Il questionario, due raccolte di dati pubblici per i progetti finali e le pagine salvate di un ateneo inventato, da cui raccogliere un elenco con un programma.</p>
+        <div class="azioni"><a href="materiali_dati.zip">Scarica i dati <span class="formato">ZIP, 200 kB</span></a></div>
+      </div>
 
-  <footer>
-    <p>Alfabetizzazione artificiale, di Paolo Buonanno e Stefano Coniglio, 2026.</p>
-  </footer>
+      <div class="scheda" id="agenti">
+        <p class="capitolo">Capitoli 14 e 15</p>
+        <h3>I file degli agenti</h3>
+        <p>I testi iniziali dei casi, le skill e i riscontri attesi, da usare con un agente. Tutti i dati sono fittizi; il libro contiene comunque ciò che serve agli esercizi.</p>
+        <div class="azioni"><a href="materiali_agenti.zip">Scarica i file <span class="formato">ZIP, 160 kB</span></a></div>
+      </div>
+    </div>
+
+    <details class="contenuto">
+      <summary>Che cosa contengono i due archivi</summary>
+      <div>
+        <p><strong>Dati del capitolo 13</strong> (<code>materiali_dati.zip</code>): il questionario fittizio, con la descrizione delle colonne; due raccolte di dati veri e pubblici per i primi due progetti finali, con le loro licenze; per il quarto, le pagine salvate del sito di un ateneo inventato, in due copie (marzo e settembre). La dashboard del PIL, il terzo progetto, scarica i suoi dati dalla Banca Mondiale.</p>
+        <p><strong>File degli agenti</strong> (<code>materiali_agenti.zip</code>):</p>
+        <ul>
+          <li><strong>Dossier</strong> (<code>dossier/</code>): cinque file sui consumi elettrici di due edifici, due soli dei quali servono al confronto, con la consegna e i risultati attesi.</li>
+          <li><strong>Studio</strong> (<code>studio/</code>): appunti e schede da confrontare con il programma d'esame, le richieste, i riscontri attesi e le skill per controllare i materiali e pianificare lo studio.</li>
+          <li><strong>Incontro</strong> (<code>incontro/</code>): i dati di un incontro da organizzare, il programma e il budget attesi, le skill per aggiornare il programma e controllare il budget.</li>
+          <li><strong>Città</strong> (<code>citta/</code>): due pacchetti di alloggio da confrontare, i riscontri sui costi e la skill per confrontare costi omogenei.</li>
+          <li><strong>Avvisi</strong> (<code>avvisi/</code>): quattro avvisi per gli studenti, l'archivio prima e dopo l'aggiornamento, il monitoraggio di una pagina pubblica e la skill per aggiornare gli avvisi.</li>
+          <li><strong>Quiz</strong> (<code>quiz/</code>): le richieste per preparare con un agente un quiz di ripasso, i riscontri attesi e il foglio per la prova con tre compagni.</li>
+          <li><strong>Istruzione nascosta</strong> (<code>istruzione_nascosta/</code>): una scheda sul ciclo dell'acqua, in PDF, con una riga invisibile che chiede all'assistente di chiudere il riassunto con una frase falsa, e il suo sorgente.</li>
+          <li><strong>Skill</strong> (<code>skill/</code>): le otto skill come cartelle con un file <code>SKILL.md</code>, da caricare in un'applicazione che le supporta.</li>
+          <li><strong>Registro delle prove</strong> (<code>registro_prove.csv</code>): il modello per annotare ogni prova di una skill.</li>
+        </ul>
+        <p>Si scarica l'archivio, lo si estrae e si apre la cartella del caso seguito nel capitolo: il libro indica quali file allegare a ogni richiesta e come controllare il risultato.</p>
+      </div>
+    </details>
+  </section>
 </main>
+
+<footer class="piede">
+  <span><strong>Alfabetizzazione artificiale</strong> · Paolo Buonanno e Stefano Coniglio, 2026</span>
+  <span>Università degli Studi di Bergamo</span>
+</footer>
 </body>
 </html>
