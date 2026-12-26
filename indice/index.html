@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indice del libro · Alfabetizzazione artificiale</title>
+<meta name="description" content="Consulta l’indice di Alfabetizzazione artificiale di Paolo Buonanno e Stefano Coniglio. Tutti i capitoli e le sezioni con le pagine dell’edizione cartacea.">
+<meta property="og:title" content="Indice del libro · Alfabetizzazione artificiale">
+<meta property="og:description" content="Un manuale per comprendere e usare l'intelligenza artificiale.">
+<meta property="og:image" content="https://alfabetizzazioneartificiale.github.io/copertina_piccola.jpg">
+<meta name="theme-color" content="#fdf8f2">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../font/DMSans_700Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../stile.css?v=20261225">
+<style>
+.sommario { max-width: 57rem; }
+.testata-indice { margin: clamp(2.5rem, 6vw, 4rem) 0 2rem; }
+.testata-indice .occhiello { line-height: 1.4; color: var(--rosso-scuro); margin-bottom: .6rem; }
+.testata-indice h1 { margin: 0 0 1rem; font: 700 clamp(2.5rem, 6vw, 4.25rem)/1.06 var(--titoli); letter-spacing: -.045em; }
+.legenda { font-size: .95rem; color: var(--grigio); margin: 0 0 1rem; }
+.riga { display: grid; grid-template-columns: 2rem minmax(0, 1fr) auto; align-items: baseline; gap: .6rem; margin: 0; padding: 1rem 0; line-height: 1.4; }
+.voce { grid-column: 2; overflow-wrap: anywhere; }
+.numero, .pagina { font-variant-numeric: tabular-nums; }
+.numero { color: var(--rosso-scuro); font-weight: 700; }
+.pagina { grid-column: 3; color: var(--grigio); white-space: nowrap; font: 400 .9rem/1.35 var(--testo); }
+.sommario h2 { font: 700 clamp(1.35rem, 3vw, 1.7rem)/1.2 var(--titoli); letter-spacing: -.02em; margin: 2rem 0 0; padding: 1.15rem 0; border-top: 3px solid var(--rosso); }
+h2.riga { grid-template-columns: minmax(0, 1fr) auto; gap: .3rem .6rem; }
+h2.riga .numero { grid-column: 1 / -1; text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; }
+h2.riga .voce { grid-column: 1; }
+h2.riga .pagina { grid-column: 2; }
+.sommario details, .extra { border-top: 1px solid var(--linea); }
+.sommario summary { cursor: pointer; list-style: none; font-weight: 700; grid-template-columns: 2rem minmax(0, 1fr) auto 1.5rem; }
+.sommario summary::-webkit-details-marker { display: none; }
+.sommario summary::after { content: "+"; color: var(--rosso-scuro); text-align: center; font-size: 1.3rem; line-height: 1; }
+.sommario details[open] summary::after { content: "−"; }
+.sommario summary:hover .voce, .sommario details[open] summary .voce { color: var(--rosso-scuro); }
+.sommario ol { list-style: none; margin: 0 0 1rem 2.6rem; padding: .5rem 1rem; background: #fff; border-radius: .45rem; }
+.sommario li { grid-template-columns: 3rem minmax(0, 1fr) auto; padding: .65rem 0; font-size: .98rem; }
+.sommario li + li { border-top: 1px solid var(--linea); }
+.sommario li .numero { color: var(--grigio); font-size: .88rem; }
+.extra { padding-right: 2.1rem; }
+.fine { border-top: 1px solid var(--linea); padding: 2rem 0 3rem; }
+@media (max-width: 36rem) {
+  .sommario ol { margin-left: 0; padding: .25rem .6rem; }
+  .sommario li { grid-template-columns: 2.55rem minmax(0, 1fr) auto; font-size: .9rem; }
+  .sommario .pulsante { width: 100%; justify-content: center; }
+  .sommario summary { font-size: 1rem; grid-template-columns: 1.5rem minmax(0, 1fr) auto 1rem; }
+  .riga { gap: .4rem; }
+  .extra { grid-template-columns: 1.5rem minmax(0, 1fr) auto; padding-right: 1.4rem; }
+  .pagina { font-size: .82rem; }
+}
+</style>
+</head>
+<body>
+<header class="barra">
+  <a class="marchio" href="../">Manuale</a>
+  <span class="filetto" aria-hidden="true"></span>
+  <nav aria-label="Sezioni del sito">
+    <a href="../#materiali">Materiali</a>
+    <a href="../#laboratori">Laboratori</a>
+    <a href="../approfondimenti/">Approfondimenti</a>
+    <a href="../#autori">Gli autori</a>
+  </nav>
+</header>
+
+
+<main class="sommario">
+  <header class="testata-indice">
+    <p class="occhiello">Alfabetizzazione artificiale</p>
+    <h1>Indice del libro</h1>
+    <p class="autori">Paolo Buonanno · Stefano Coniglio</p>
+    <div class="pulsanti">
+      <a class="pulsante pieno" href="../indice.pdf">Indice in PDF <small>5 pagine</small></a>
+      <a class="pulsante" href="../primo_capitolo.pdf">Leggi il primo capitolo <small>PDF</small></a>
+    </div>
+  </header>
+  <div class="corpo-indice">
+    <p class="legenda">Apri un capitolo per consultarne le sezioni. I numeri di pagina si riferiscono all’edizione cartacea di 342 pagine.</p>
+    <p class="riga extra"><span class="voce">Come usare questo manuale</span><span class="pagina">p. viii</span></p>
+    <h2 class="riga"><span class="numero">Parte I</span><span class="voce">Primo contatto</span><span class="pagina">p. 1</span></h2>
+    <details id="capitolo-1">
+      <summary class="riga"><span class="numero">1</span><span class="voce">Primo contatto con l’IA: provare prima di teorizzare</span><span class="pagina">p. 2</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">1.1</span><span class="voce">Aprire una conversazione</span><span class="pagina">p. 2</span></li>
+        <li class="riga"><span class="numero">1.2</span><span class="voce">Che cos’è, in pratica, un prompt</span><span class="pagina">p. 3</span></li>
+        <li class="riga"><span class="numero">1.3</span><span class="voce">Quando una richiesta lascia troppo da decidere</span><span class="pagina">p. 4</span></li>
+        <li class="riga"><span class="numero">1.4</span><span class="voce">La fotosintesi in una conversazione completa</span><span class="pagina">p. 5</span></li>
+        <li class="riga"><span class="numero">1.5</span><span class="voce">Il prompt come inizio di una conversazione</span><span class="pagina">p. 8</span></li>
+        <li class="riga"><span class="numero">1.6</span><span class="voce">Perché la prima risposta può cambiare</span><span class="pagina">p. 9</span></li>
+        <li class="riga"><span class="numero">1.7</span><span class="voce">Che cosa controllare subito in una risposta</span><span class="pagina">p. 9</span></li>
+        <li class="riga"><span class="numero">1.8</span><span class="voce">Il prompting come esercizio di precisione</span><span class="pagina">p. 10</span></li>
+      </ol>
+    </details>
+    <details id="capitolo-2">
+      <summary class="riga"><span class="numero">2</span><span class="voce">Plausibile non vuol dire vero: verificare le risposte dell’IA</span><span class="pagina">p. 11</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">2.1</span><span class="voce">Cercare informazioni e generare una risposta</span><span class="pagina">p. 12</span></li>
+        <li class="riga"><span class="numero">2.2</span><span class="voce">Una risposta plausibile non è ancora una risposta verificata</span><span class="pagina">p. 14</span></li>
+        <li class="riga"><span class="numero">2.3</span><span class="voce">Le allucinazioni dei modelli linguistici</span><span class="pagina">p. 15</span></li>
+        <li class="riga"><span class="numero">2.4</span><span class="voce">Un controllo completo su una fonte</span><span class="pagina">p. 17</span></li>
+        <li class="riga"><span class="numero">2.5</span><span class="voce">Validare una risposta</span><span class="pagina">p. 20</span></li>
+        <li class="riga"><span class="numero">2.6</span><span class="voce">Gli usi che richiedono particolare attenzione</span><span class="pagina">p. 22</span></li>
+        <li class="riga"><span class="numero">2.7</span><span class="voce">Usare l’IA mantenendo il controllo del lavoro</span><span class="pagina">p. 25</span></li>
+      </ol>
+    </details>
+    <h2 class="riga"><span class="numero">Parte II</span><span class="voce">Capire come funziona</span><span class="pagina">p. 29</span></h2>
+    <details id="capitolo-3">
+      <summary class="riga"><span class="numero">3</span><span class="voce">Che cos’è davvero l’Intelligenza Artificiale?</span><span class="pagina">p. 30</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">3.1</span><span class="voce">Una parola che sembra ovvia, ma non lo è</span><span class="pagina">p. 30</span></li>
+        <li class="riga"><span class="numero">3.2</span><span class="voce">Che cosa rende «intelligente» una macchina?</span><span class="pagina">p. 32</span></li>
+        <li class="riga"><span class="numero">3.3</span><span class="voce">Sistemi specializzati, modelli di uso generale e AGI</span><span class="pagina">p. 33</span></li>
+        <li class="riga"><span class="numero">3.4</span><span class="voce">Dalle regole ai dati</span><span class="pagina">p. 34</span></li>
+        <li class="riga"><span class="numero">3.5</span><span class="voce">I molti ambiti dell’IA</span><span class="pagina">p. 36</span></li>
+        <li class="riga"><span class="numero">3.6</span><span class="voce">Come si usa un LLM: chat, API, agenti</span><span class="pagina">p. 37</span></li>
+        <li class="riga"><span class="numero">3.7</span><span class="voce">L’IA nella vita quotidiana</span><span class="pagina">p. 38</span></li>
+        <li class="riga"><span class="numero">3.8</span><span class="voce">Riconoscere capacità e limiti</span><span class="pagina">p. 40</span></li>
+      </ol>
+    </details>
+    <details id="capitolo-4">
+      <summary class="riga"><span class="numero">4</span><span class="voce">Storia, immaginario e origini dell’intelligenza artificiale</span><span class="pagina">p. 43</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">4.1</span><span class="voce">Perché la storia conta</span><span class="pagina">p. 44</span></li>
+        <li class="riga"><span class="numero">4.2</span><span class="voce">Prima dei computer</span><span class="pagina">p. 44</span></li>
+        <li class="riga"><span class="numero">4.3</span><span class="voce">Il Novecento e la macchina pensante</span><span class="pagina">p. 45</span></li>
+        <li class="riga"><span class="numero">4.4</span><span class="voce">Dartmouth e la nascita di un campo di ricerca</span><span class="pagina">p. 46</span></li>
+        <li class="riga"><span class="numero">4.5</span><span class="voce">I primi programmi e l’effetto ELIZA</span><span class="pagina">p. 47</span></li>
+        <li class="riga"><span class="numero">4.6</span><span class="voce">Gli inverni dell’IA</span><span class="pagina">p. 49</span></li>
+        <li class="riga"><span class="numero">4.7</span><span class="voce">Dai sistemi esperti ai dati</span><span class="pagina">p. 49</span></li>
+        <li class="riga"><span class="numero">4.8</span><span class="voce">Il ritorno delle reti neurali</span><span class="pagina">p. 50</span></li>
+        <li class="riga"><span class="numero">4.9</span><span class="voce">Dai Transformer all’IA generativa</span><span class="pagina">p. 51</span></li>
+        <li class="riga"><span class="numero">4.10</span><span class="voce">Dal 2023 a oggi</span><span class="pagina">p. 53</span></li>
+        <li class="riga"><span class="numero">4.11</span><span class="voce">IA e letteratura</span><span class="pagina">p. 54</span></li>
+        <li class="riga"><span class="numero">4.12</span><span class="voce">Alcuni pionieri da ricordare</span><span class="pagina">p. 56</span></li>
+        <li class="riga"><span class="numero">4.13</span><span class="voce">Una linea del tempo per orientarsi</span><span class="pagina">p. 57</span></li>
+      </ol>
+    </details>
+    <details id="capitolo-5">
+      <summary class="riga"><span class="numero">5</span><span class="voce">Token, linguaggio e finestra di contesto</span><span class="pagina">p. 58</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">5.1</span><span class="voce">Dal linguaggio umano al linguaggio delle macchine</span><span class="pagina">p. 59</span></li>
+        <li class="riga"><span class="numero">5.2</span><span class="voce">Che cos’è un token?</span><span class="pagina">p. 60</span></li>
+        <li class="riga"><span class="numero">5.3</span><span class="voce">Dal token al numero</span><span class="pagina">p. 61</span></li>
+        <li class="riga"><span class="numero">5.4</span><span class="voce">La finestra di contesto</span><span class="pagina">p. 63</span></li>
+        <li class="riga"><span class="numero">5.5</span><span class="voce">Perché i token contano nell’uso reale</span><span class="pagina">p. 67</span></li>
+        <li class="riga"><span class="numero">5.6</span><span class="voce">Mini laboratorio: osservare i token</span><span class="pagina">p. 67</span></li>
+        <li class="riga"><span class="numero">5.7</span><span class="voce">Una verifica prima di proseguire</span><span class="pagina">p. 69</span></li>
+      </ol>
+    </details>
+    <details id="capitolo-6">
+      <summary class="riga"><span class="numero">6</span><span class="voce">Come l’IA genera una risposta</span><span class="pagina">p. 70</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">6.1</span><span class="voce">Perché l’IA genera token dopo token</span><span class="pagina">p. 71</span></li>
+        <li class="riga"><span class="numero">6.2</span><span class="voce">Probabilità, scelta e variabilità</span><span class="pagina">p. 73</span></li>
+        <li class="riga"><span class="numero">6.3</span><span class="voce">Una risposta che prende forma</span><span class="pagina">p. 75</span></li>
+        <li class="riga"><span class="numero">6.4</span><span class="voce">Il meccanismo dell’attenzione</span><span class="pagina">p. 75</span></li>
+        <li class="riga"><span class="numero">6.5</span><span class="voce">Temperatura e selezione dei token</span><span class="pagina">p. 77</span></li>
+        <li class="riga"><span class="numero">6.6</span><span class="voce">Perché le risposte cambiano</span><span class="pagina">p. 79</span></li>
+        <li class="riga"><span class="numero">6.7</span><span class="voce">Quando l’IA si interrompe o perde il filo</span><span class="pagina">p. 80</span></li>
+        <li class="riga"><span class="numero">6.8</span><span class="voce">Mini laboratorio: stessa domanda, risposte diverse</span><span class="pagina">p. 81</span></li>
+        <li class="riga"><span class="numero">6.9</span><span class="voce">Capacità osservabili e comprensione</span><span class="pagina">p. 82</span></li>
+        <li class="riga"><span class="numero">6.10</span><span class="voce">I modelli di ragionamento</span><span class="pagina">p. 83</span></li>
+        <li class="riga"><span class="numero">6.11</span><span class="voce">Dal funzionamento alla richiesta</span><span class="pagina">p. 85</span></li>
+      </ol>
+    </details>
+    <h2 class="riga"><span class="numero">Parte III</span><span class="voce">Scrivere buoni prompt</span><span class="pagina">p. 87</span></h2>
+    <details id="capitolo-7">
+      <summary class="riga"><span class="numero">7</span><span class="voce">La grammatica del buon prompt</span><span class="pagina">p. 88</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">7.1</span><span class="voce">Che cos’è un prompt</span><span class="pagina">p. 89</span></li>
+        <li class="riga"><span class="numero">7.2</span><span class="voce">Anatomia di un prompt efficace</span><span class="pagina">p. 90</span></li>
+        <li class="riga"><span class="numero">7.3</span><span class="voce">Ruolo, target, compito, contesto</span><span class="pagina">p. 91</span></li>
+        <li class="riga"><span class="numero">7.4</span><span class="voce">Vincoli, formato, criteri di qualità</span><span class="pagina">p. 93</span></li>
+        <li class="riga"><span class="numero">7.5</span><span class="voce">Un caso completo: lo studente di chimica</span><span class="pagina">p. 94</span></li>
+        <li class="riga"><span class="numero">7.6</span><span class="voce">Sei indicazioni da adattare al compito</span><span class="pagina">p. 97</span></li>
+        <li class="riga"><span class="numero">7.7</span><span class="voce">Errori tipici</span><span class="pagina">p. 98</span></li>
+        <li class="riga"><span class="numero">7.8</span><span class="voce">Cinque accorgimenti, e come verificarli</span><span class="pagina">p. 100</span></li>
+        <li class="riga"><span class="numero">7.9</span><span class="voce">Che cosa arriva all’LLM oltre alla nostra richiesta</span><span class="pagina">p. 101</span></li>
+        <li class="riga"><span class="numero">7.10</span><span class="voce">Una traccia per progettare la richiesta</span><span class="pagina">p. 103</span></li>
+        <li class="riga"><span class="numero">7.11</span><span class="voce">Prima di passare alle tecniche</span><span class="pagina">p. 105</span></li>
+      </ol>
+    </details>
+    <details id="capitolo-8">
+      <summary class="riga"><span class="numero">8</span><span class="voce">Le tecniche fondamentali di prompting</span><span class="pagina">p. 106</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">8.1</span><span class="voce">Dalla regola alla tecnica</span><span class="pagina">p. 107</span></li>
+        <li class="riga"><span class="numero">8.2</span><span class="voce">Zero-shot: chiedere senza esempi</span><span class="pagina">p. 107</span></li>
+        <li class="riga"><span class="numero">8.3</span><span class="voce">One-shot: un esempio per fissare lo stile</span><span class="pagina">p. 108</span></li>
+        <li class="riga"><span class="numero">8.4</span><span class="voce">Few-shot: guidare con alcuni esempi</span><span class="pagina">p. 110</span></li>
+        <li class="riga"><span class="numero">8.5</span><span class="voce">Ruoli e personas: impostare la prospettiva</span><span class="pagina">p. 111</span></li>
+        <li class="riga"><span class="numero">8.6</span><span class="voce">Tono e registro: scegliere la voce giusta</span><span class="pagina">p. 112</span></li>
+        <li class="riga"><span class="numero">8.7</span><span class="voce">Formato di uscita: progettare la struttura dell’output</span><span class="pagina">p. 114</span></li>
+        <li class="riga"><span class="numero">8.8</span><span class="voce">Vincoli utili: guidare senza irrigidire</span><span class="pagina">p. 115</span></li>
+        <li class="riga"><span class="numero">8.9</span><span class="voce">Refining: migliorare il prompt passo dopo passo</span><span class="pagina">p. 115</span></li>
+        <li class="riga"><span class="numero">8.10</span><span class="voce">Mini laboratorio: riscrivere un prompt inefficace</span><span class="pagina">p. 117</span></li>
+        <li class="riga"><span class="numero">8.11</span><span class="voce">Scegliere la tecnica per il proprio studio</span><span class="pagina">p. 119</span></li>
+      </ol>
+    </details>
+    <details id="capitolo-9">
+      <summary class="riga"><span class="numero">9</span><span class="voce">Laboratorio di prompting per lo studio</span><span class="pagina">p. 120</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">9.1</span><span class="voce">Capire un concetto difficile</span><span class="pagina">p. 121</span></li>
+        <li class="riga"><span class="numero">9.2</span><span class="voce">Riassumere senza banalizzare</span><span class="pagina">p. 122</span></li>
+        <li class="riga"><span class="numero">9.3</span><span class="voce">Creare quiz, mappe, schemi e flashcard</span><span class="pagina">p. 124</span></li>
+        <li class="riga"><span class="numero">9.4</span><span class="voce">Prepararsi a un’interrogazione</span><span class="pagina">p. 129</span></li>
+        <li class="riga"><span class="numero">9.5</span><span class="voce">Ripassare e autovalutarsi</span><span class="pagina">p. 130</span></li>
+        <li class="riga"><span class="numero">9.6</span><span class="voce">Esempi per storia, scienze, matematica, filosofia</span><span class="pagina">p. 131</span></li>
+        <li class="riga"><span class="numero">9.7</span><span class="voce">Prepararsi a un colloquio di lavoro</span><span class="pagina">p. 133</span></li>
+        <li class="riga"><span class="numero">9.8</span><span class="voce">Una prova finale senza IA</span><span class="pagina">p. 135</span></li>
+      </ol>
+    </details>
+    <details id="capitolo-10">
+      <summary class="riga"><span class="numero">10</span><span class="voce">Laboratorio di prompting per scrittura e vita quotidiana</span><span class="pagina">p. 137</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">10.1</span><span class="voce">Dallo studio alla vita quotidiana</span><span class="pagina">p. 138</span></li>
+        <li class="riga"><span class="numero">10.2</span><span class="voce">Email e messaggi</span><span class="pagina">p. 138</span></li>
+        <li class="riga"><span class="numero">10.3</span><span class="voce">Pianificare studio e lavoro</span><span class="pagina">p. 140</span></li>
+        <li class="riga"><span class="numero">10.4</span><span class="voce">Brainstorming e generazione di idee</span><span class="pagina">p. 143</span></li>
+        <li class="riga"><span class="numero">10.5</span><span class="voce">Riscrivere, tradurre, semplificare</span><span class="pagina">p. 143</span></li>
+        <li class="riga"><span class="numero">10.6</span><span class="voce">Uso personale e familiare</span><span class="pagina">p. 145</span></li>
+        <li class="riga"><span class="numero">10.7</span><span class="voce">Accessibilità e inclusione</span><span class="pagina">p. 147</span></li>
+        <li class="riga"><span class="numero">10.8</span><span class="voce">Quando fermarsi e verificare</span><span class="pagina">p. 148</span></li>
+      </ol>
+    </details>
+    <details id="capitolo-11">
+      <summary class="riga"><span class="numero">11</span><span class="voce">Strategie avanzate di prompting</span><span class="pagina">p. 150</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">11.1</span><span class="voce">Dividere il lavoro in fasi (prompt chaining)</span><span class="pagina">p. 151</span></li>
+        <li class="riga"><span class="numero">11.2</span><span class="voce">Fare un passo indietro (step-back)</span><span class="pagina">p. 152</span></li>
+        <li class="riga"><span class="numero">11.3</span><span class="voce">Ragionamento guidato</span><span class="pagina">p. 154</span></li>
+        <li class="riga"><span class="numero">11.4</span><span class="voce">Confrontare più soluzioni</span><span class="pagina">p. 155</span></li>
+        <li class="riga"><span class="numero">11.5</span><span class="voce">Cambiare la domanda (reframing)</span><span class="pagina">p. 158</span></li>
+        <li class="riga"><span class="numero">11.6</span><span class="voce">Far migliorare il prompt all’LLM (meta prompting)</span><span class="pagina">p. 159</span></li>
+        <li class="riga"><span class="numero">11.7</span><span class="voce">Ricavare un prompt riutilizzabile</span><span class="pagina">p. 160</span></li>
+        <li class="riga"><span class="numero">11.8</span><span class="voce">Chiedere chiarimenti prima di iniziare</span><span class="pagina">p. 161</span></li>
+        <li class="riga"><span class="numero">11.9</span><span class="voce">Discutere il piano prima dell’esecuzione</span><span class="pagina">p. 162</span></li>
+        <li class="riga"><span class="numero">11.10</span><span class="voce">Quando l’avanzato serve davvero</span><span class="pagina">p. 163</span></li>
+        <li class="riga"><span class="numero">11.11</span><span class="voce">Laboratorio: da prompt base a prompt strategico</span><span class="pagina">p. 164</span></li>
+        <li class="riga"><span class="numero">11.12</span><span class="voce">Dal procedimento agli strumenti</span><span class="pagina">p. 166</span></li>
+      </ol>
+    </details>
+    <details id="capitolo-12">
+      <summary class="riga"><span class="numero">12</span><span class="voce">Immagini, documenti, audio: lavorare con progetti multimediali e interdisciplinari</span><span class="pagina">p. 167</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">12.1</span><span class="voce">Prompting con immagini</span><span class="pagina">p. 168</span></li>
+        <li class="riga"><span class="numero">12.2</span><span class="voce">Chiedere un’immagine</span><span class="pagina">p. 171</span></li>
+        <li class="riga"><span class="numero">12.3</span><span class="voce">Prompting con PDF, tabelle e grafici</span><span class="pagina">p. 177</span></li>
+        <li class="riga"><span class="numero">12.4</span><span class="voce">Audio, video e trascrizioni</span><span class="pagina">p. 179</span></li>
+        <li class="riga"><span class="numero">12.5</span><span class="voce">Un progetto completo su energia e dati</span><span class="pagina">p. 180</span></li>
+        <li class="riga"><span class="numero">12.6</span><span class="voce">Altri progetti interdisciplinari guidati</span><span class="pagina">p. 183</span></li>
+        <li class="riga"><span class="numero">12.7</span><span class="voce">Controllare il percorso fra i materiali</span><span class="pagina">p. 185</span></li>
+      </ol>
+    </details>
+    <p class="riga extra"><span class="voce">Dieci prompt collaudati</span><span class="pagina">p. 187</span></p>
+    <h2 class="riga"><span class="numero">Parte IV</span><span class="voce">Lavorare con dati, codice e agenti</span><span class="pagina">p. 191</span></h2>
+    <p class="riga extra"><span class="voce">Che cosa ci serve</span><span class="pagina">p. 192</span></p>
+    <details id="capitolo-13">
+      <summary class="riga"><span class="numero">13</span><span class="voce">Analizzare dati e scrivere codice con l’IA</span><span class="pagina">p. 193</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">13.1</span><span class="voce">Perché per i numeri serve il codice</span><span class="pagina">p. 194</span></li>
+        <li class="riga"><span class="numero">13.2</span><span class="voce">Dal disegno al codice</span><span class="pagina">p. 195</span></li>
+        <li class="riga"><span class="numero">13.3</span><span class="voce">Un questionario con errori nascosti</span><span class="pagina">p. 196</span></li>
+        <li class="riga"><span class="numero">13.4</span><span class="voce">I controlli che non richiedono l’IA</span><span class="pagina">p. 201</span></li>
+        <li class="riga"><span class="numero">13.5</span><span class="voce">Le formule del foglio di calcolo</span><span class="pagina">p. 202</span></li>
+        <li class="riga"><span class="numero">13.6</span><span class="voce">Quando lo strumento non collabora</span><span class="pagina">p. 202</span></li>
+        <li class="riga"><span class="numero">13.7</span><span class="voce">Dati personali nei file</span><span class="pagina">p. 203</span></li>
+        <li class="riga"><span class="numero">13.8</span><span class="voce">Attività</span><span class="pagina">p. 204</span></li>
+        <li class="riga"><span class="numero">13.9</span><span class="voce">Quattro progetti, dall’analisi alla raccolta dei dati</span><span class="pagina">p. 205</span></li>
+      </ol>
+    </details>
+    <details id="capitolo-14">
+      <summary class="riga"><span class="numero">14</span><span class="voce">Gli agenti: dal sistema che risponde al sistema che agisce</span><span class="pagina">p. 212</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">14.1</span><span class="voce">Che cosa rende agentico un sistema</span><span class="pagina">p. 213</span></li>
+        <li class="riga"><span class="numero">14.2</span><span class="voce">Strumenti, contesto e avanzamento del lavoro</span><span class="pagina">p. 215</span></li>
+        <li class="riga"><span class="numero">14.3</span><span class="voce">Programmare con un agente</span><span class="pagina">p. 218</span></li>
+        <li class="riga"><span class="numero">14.4</span><span class="voce">Un dossier sui consumi elettrici</span><span class="pagina">p. 220</span></li>
+        <li class="riga"><span class="numero">14.5</span><span class="voce">Quando intervenire e quali azioni autorizzare</span><span class="pagina">p. 224</span></li>
+        <li class="riga"><span class="numero">14.6</span><span class="voce">Valutare il risultato e provare senza un account</span><span class="pagina">p. 230</span></li>
+      </ol>
+    </details>
+    <details id="capitolo-15">
+      <summary class="riga"><span class="numero">15</span><span class="voce">Usare gli agenti per studiare e realizzare progetti</span><span class="pagina">p. 235</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">15.1</span><span class="voce">Quando vale la pena affidare un compito a un agente</span><span class="pagina">p. 236</span></li>
+        <li class="riga"><span class="numero">15.2</span><span class="voce">Una procedura che possiamo riutilizzare</span><span class="pagina">p. 237</span></li>
+        <li class="riga"><span class="numero">15.3</span><span class="voce">Costruire la skill di controllo dei materiali</span><span class="pagina">p. 240</span></li>
+        <li class="riga"><span class="numero">15.4</span><span class="voce">Salvare, richiamare e provare su nuovi materiali</span><span class="pagina">p. 245</span></li>
+        <li class="riga"><span class="numero">15.5</span><span class="voce">Un agente può usare più skill</span><span class="pagina">p. 247</span></li>
+        <li class="riga"><span class="numero">15.6</span><span class="voce">Un incarico che produce documenti e deve adattarsi</span><span class="pagina">p. 249</span></li>
+        <li class="riga"><span class="numero">15.7</span><span class="voce">Dividere un progetto fra più agenti</span><span class="pagina">p. 253</span></li>
+        <li class="riga"><span class="numero">15.8</span><span class="voce">Mantenere un archivio e riprendere un’attività nel tempo</span><span class="pagina">p. 258</span></li>
+        <li class="riga"><span class="numero">15.9</span><span class="voce">Costruire con un agente il quiz di ripasso della classe</span><span class="pagina">p. 263</span></li>
+        <li class="riga"><span class="numero">15.10</span><span class="voce">Mettere alla prova il proprio progetto</span><span class="pagina">p. 265</span></li>
+      </ol>
+    </details>
+    <h2 class="riga"><span class="numero">Parte V</span><span class="voce">Usare l’IA con consapevolezza</span><span class="pagina">p. 269</span></h2>
+    <details id="capitolo-16">
+      <summary class="riga"><span class="numero">16</span><span class="voce">Rischi, responsabilità e uso consapevole dell’IA</span><span class="pagina">p. 270</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">16.1</span><span class="voce">Opportunità e vantaggi</span><span class="pagina">p. 270</span></li>
+        <li class="riga"><span class="numero">16.2</span><span class="voce">Rischi e sfide</span><span class="pagina">p. 271</span></li>
+        <li class="riga"><span class="numero">16.3</span><span class="voce">Bias e discriminazione</span><span class="pagina">p. 273</span></li>
+        <li class="riga"><span class="numero">16.4</span><span class="voce">Privacy e dati</span><span class="pagina">p. 276</span></li>
+        <li class="riga"><span class="numero">16.5</span><span class="voce">Quando l’IA diventa un confidente</span><span class="pagina">p. 278</span></li>
+        <li class="riga"><span class="numero">16.6</span><span class="voce">Copyright e opere generate</span><span class="pagina">p. 280</span></li>
+        <li class="riga"><span class="numero">16.7</span><span class="voce">Sicurezza tecnica</span><span class="pagina">p. 281</span></li>
+        <li class="riga"><span class="numero">16.8</span><span class="voce">Governance, AI Act e regole</span><span class="pagina">p. 285</span></li>
+        <li class="riga"><span class="numero">16.9</span><span class="voce">Sostenibilità ambientale e sociale</span><span class="pagina">p. 287</span></li>
+        <li class="riga"><span class="numero">16.10</span><span class="voce">Verso un uso etico e responsabile</span><span class="pagina">p. 288</span></li>
+        <li class="riga"><span class="numero">16.11</span><span class="voce">Conclusione</span><span class="pagina">p. 289</span></li>
+      </ol>
+    </details>
+    <details id="capitolo-17">
+      <summary class="riga"><span class="numero">17</span><span class="voce">IA, creatività, scuola e futuro dell’apprendimento</span><span class="pagina">p. 291</span></summary>
+      <ol>
+        <li class="riga"><span class="numero">17.1</span><span class="voce">IA e scrittura</span><span class="pagina">p. 292</span></li>
+        <li class="riga"><span class="numero">17.2</span><span class="voce">Immagini e musica generate</span><span class="pagina">p. 295</span></li>
+        <li class="riga"><span class="numero">17.3</span><span class="voce">Tutor intelligenti e apprendimento personalizzato</span><span class="pagina">p. 299</span></li>
+        <li class="riga"><span class="numero">17.4</span><span class="voce">Collaborazione tra intelligenza umana e artificiale</span><span class="pagina">p. 301</span></li>
+        <li class="riga"><span class="numero">17.5</span><span class="voce">Cinque domande sul futuro, e come ragionarci</span><span class="pagina">p. 303</span></li>
+        <li class="riga"><span class="numero">17.6</span><span class="voce">Riflessione conclusiva</span><span class="pagina">p. 305</span></li>
+        <li class="riga"><span class="voce">Per continuare</span><span class="pagina">p. 307</span></li>
+      </ol>
+    </details>
+    <h2 class="apparati">Apparati</h2>
+    <p class="riga extra"><span class="numero">A</span><span class="voce">Glossario essenziale</span><span class="pagina">p. 308</span></p>
+    <p class="riga extra"><span class="voce">Bibliografia essenziale</span><span class="pagina">p. 321</span></p>
+    <p class="riga extra"><span class="voce">Indice analitico</span><span class="pagina">p. 324</span></p>
+  </div>
+  <div class="pulsanti fine">
+    <a class="pulsante pieno" href="https://www.amazon.it/dp/B0HXLCHNLH">Acquista su Amazon <span aria-hidden="true">↗</span></a>
+    <a class="pulsante" href="../#materiali">Materiali del libro</a>
+  </div>
+</main>
+<footer class="piede">
+  <span><strong>Alfabetizzazione artificiale</strong> · Paolo Buonanno e Stefano Coniglio, 2026</span>
+  <a href="#">Torna in alto ↑</a>
+</footer>
+</body>
+</html>
